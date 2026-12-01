@@ -4,9 +4,10 @@ The go-to page for turning an assembled PCBA into a working prototype
 handbell: what to buy, what to print, how to make the speaker lead and the
 order of assembly.
 
-> **Prototype status (November 2026).** Eight PCBAs are on order (10 boards,
-> 8 assembled). Nothing on this page has been built with the six-layer board
-> yet. The printed parts and hardware below come from the completed
+> **Prototype status (November 2026).** The owner assembled the first
+> working handbell with a JLCPCB six-layer board. See the [physical fit
+> observations and M2 test coupon](../mechanical/studies/2026-11-30-first-build/README.md)
+> before printing another shell. The structural prints and hardware below come from the completed
 > **four-layer** fit model; they have not been re-checked against the
 > six-layer board or the new flush speaker connector. This is a design
 > review build for adults at the bench, **not a child-use kit**. Read the

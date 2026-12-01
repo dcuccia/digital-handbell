@@ -35,9 +35,10 @@ No relief or six-layer assembly is implemented by this documentation refresh.
 **First physical build (owner report, late November 2026).** The owner has
 assembled a working handbell from the JLCPCB six-layer PCBA, using parts
 printed from `extended-run`. Bench observations of what fit, what needed
-rework and as-printed dimensions are not yet recorded in the repository.
-Record them as owner bench evidence before relying on the old nominal fit
-report for a new iteration.
+rework, the six-layer USB datum comparison and a **small K2 fastener test
+print** are in the [first-build follow-up](studies/2026-11-30-first-build/README.md).
+As-printed dimensions are not yet measured. The coupon is not a replacement
+shell or a completed six-layer CAD assembly.
 
 ## Starting a new mechanical iteration
 
