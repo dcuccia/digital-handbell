@@ -32,6 +32,69 @@ direction is a housing relief at the east tab, not an unreviewed connector
 move. See the [J1 disposition](../hardware/handbell/quote-prep/2026-11-09-six-layer/unresolved-before-ordering.md#c-assembly-and-placement).
 No relief or six-layer assembly is implemented by this documentation refresh.
 
+**First physical build (owner report, late November 2026).** The owner has
+assembled a working handbell from the JLCPCB six-layer PCBA, using parts
+printed from `extended-run`. Bench observations of what fit, what needed
+rework and as-printed dimensions are not yet recorded in the repository.
+Record them as owner bench evidence before relying on the old nominal fit
+report for a new iteration.
+
+## Starting a new mechanical iteration
+
+Use this checklist so a new enclosure revision reuses the existing tooling
+rather than rebuilding it.
+
+1. **Collect bench evidence first.** Ask for the first build's fit
+   observations and caliper measurements of the printed and assembled parts.
+   Keep owner observations, measured values and assumptions separate, as
+   [the shell/speaker inputs](../docs/measurements/2026-09-11-shell-speaker-inputs.json) do.
+2. **Start a new dated study folder.** Never edit or regenerate into
+   `studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/`:
+   it is the record of what was printed. Copy its inputs into the new folder
+   and point the builder's `--output` there.
+3. **Reuse the headless builder pattern.**
+   [`tools/build_printed_bell.py`](../tools/build_printed_bell.py) runs inside
+   `FreeCADCmd.exe` with isolated preferences, a per-run token and a fresh
+   completion marker (`--placement`, `--output`, `--freecad-cmd`,
+   `--launch-timeout-seconds`, default 2400). It records the hashes of every
+   bound input in `completion.json` and exports STEP before tessellating STL.
+   [`tools/check_printed_bell.py`](../tools/check_printed_bell.py) screens fit
+   and clearance against the same inputs. Older studies use the same pattern
+   (`build_t8_cartridge.py`, `build_integrated_cartridge.py`).
+4. **Allow for long builds.** A complete printed-bell export takes tens of
+   minutes; a 540-second run timed out during export. Treat a timeout or a
+   missing completion marker as incomplete, never as success, even if older
+   exports are present. The parent `imu-four-layer-review/` files are exactly
+   such a partial attempt.
+5. **Bind the electronics you are fitting.** `extended-run` is bound to the
+   four-layer PCB `d2a098b0`. A six-layer iteration must rebind to PCB
+   `2f738ccb` (or a later board) and model J1's mated ACHLR-02V-S plug, the
+   wire exit along the board, and both rear Keystone 254 clips. JLC V-scores
+   the two 4.6 mm equator ears when it panelises the board, so their ends are
+   rough: do not use them as precise datums
+   ([manufacturing lessons](../docs/agent-first-pcb-workflow.md#phase-8-electrical-and-release-review)).
+6. **Preserve assembly invariants.** The speaker, yoke and PCB go in that
+   order, with the recorded small gaps. Insulate the cell, contacts and
+   hardware; the 1-1.5 mm proud-plastic target is a design target, not
+   qualified insulation. Keep speaker leads clear of the cone.
+7. **Deliver.** Each iteration should deliver STEP and `INERT-*.stl` files
+   (mm, assembly coordinates; slicers translate and rotate, never scale),
+   a fit report and a short README stating its PCB revision and limits.
+   When a set is ready to print, update the print table and orientation
+   notes in the [build guide](../docs/build-a-handbell.md#3-print-the-parts)
+   and this page's "Which files should I open?" table.
+8. **Publish images carefully.** Label every render with its CAD and PCB
+   revision, and register it in the
+   [gallery manifest](../docs/images/showcase/sources.json).
+   - Generated instruction SVGs follow
+     [`tools/draw_achl_illustrations.py`](../tools/draw_achl_illustrations.py):
+     model the parts from published dimensions, project them, and write
+     deterministic LF output. The manifest hashes LF bytes, and
+     `.gitattributes` pins `build-*.svg` to LF.
+   - No SVG rasterizer is assumed on Windows; Chromium (Playwright) works.
+     Write each preview to a new filename, because reused names can show
+     cached images.
+
 ## Preserved studies
 
 | Location | What it preserves |

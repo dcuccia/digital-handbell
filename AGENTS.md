@@ -2076,6 +2076,8 @@ in the linked closure plan.
   and documented Q3/jumper corrections; do not silence USB clearance findings.
 - Mechanical component heights and battery blocks are screening placeholders,
   not qualified parts. Follow the FreeCAD handoff before changing shared geometry.
+  For a new enclosure/printed-part iteration, start with
+  `mechanical/README.md#starting-a-new-mechanical-iteration`.
 - Preserve the 0.2 print snapshot while investigating the owner's preferred
   speaker-facing electronics/handle-side cell alternative. PCB battery contacts
   may be through-hole or SMT with a capture cradle; no cell/holder is selected.
