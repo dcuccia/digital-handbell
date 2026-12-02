@@ -2,16 +2,16 @@
 
 [Project home](../README.md) · [Documentation](README.md) · [Contributing](../CONTRIBUTING.md)
 
-**Updated November 10, 2026.** We have a zero-open six-layer layout, a
-public review snapshot and a placed prototype PCBA order. We do not yet
-have a demonstrated working custom instrument or a fabrication release.
+**Mechanical update, December 2, 2026.** The owner assembled a working
+six-layer prototype with the earlier printed parts. The next fit print is
+a bench experiment, not a fabrication or safety release.
 
 ## Now: review the design we have
 
 | Workstream | Starting evidence | Next concrete outcome |
 |---|---|---|
 | Electrical and layout review | [Six-layer review brief](pcb-review-2026-11.md), snapshot `2f738ccb` | Disposition native rule/parity findings; review power/returns, USB, clock, decoupling and recovery. Track in [#4](https://github.com/dcuccia/digital-handbell/issues/4) / [#7](https://github.com/dcuccia/digital-handbell/issues/7). |
-| Mechanical integration | [Completed four-layer-era FreeCAD assembly](../mechanical/README.md) | Rebind the six-layer board and actual part poses; add/check the J1 speaker-plug and wire-exit relief, mounts, USB access, cell isolation and service sequence. [#5](https://github.com/dcuccia/digital-handbell/issues/5). |
+| Mechanical integration | [K2 R1 prints and six-layer nominal fit assembly](../mechanical/studies/2026-12-02-k2-fit/README.md) | Try the nut pockets, cable seating, gasket A/B, washer clamp and dummy-cell rebound; inspect the real J1 wire bend and service path. [#5](https://github.com/dcuccia/digital-handbell/issues/5). |
 | Manufacturing and sourcing | [Order package](../hardware/handbell/quote-prep/2026-11-09-six-layer/README.md) | Record the placed order's final details; on arrival, check via fill, R27/J2 substitutions and every placement/polarity against the package. [#8](https://github.com/dcuccia/digital-handbell/issues/8). |
 | Firmware and bench work | [Firmware](../firmware/README.md), [bring-up steps](firmware/bring-up.md), [requirements](firmware/plan-and-experiments.md) | First firmware is implemented and tested on a computer. Next: run the bring-up scripts on one board (IMU/CTRL9_XL, button, audio sequencing), then measure latency, false rings, levels and quiet idle. Record replayable gesture traces. [#3](https://github.com/dcuccia/digital-handbell/issues/3), [#6](https://github.com/dcuccia/digital-handbell/issues/6), [#13](https://github.com/dcuccia/digital-handbell/issues/13). |
 
@@ -63,7 +63,7 @@ separately; the standalone bell must not depend on them.
 |---|---|
 | [M0: discovery and reference proof](https://github.com/dcuccia/digital-handbell/milestone/1) | Reference imports and measurements exist; a bench proof is still needed. |
 | [M1: schematic and subsystem prototypes](https://github.com/dcuccia/digital-handbell/milestone/2) | Electrical and enclosure drafts exist; review and instrument behavior remain open. |
-| [M2: custom hardware prototype](https://github.com/dcuccia/digital-handbell/milestone/3) | Current focus: routed six-layer design and quote, not yet an assembled/working prototype. |
+| [M2: custom hardware prototype](https://github.com/dcuccia/digital-handbell/milestone/3) | First bell assembled; physical fit iteration and system qualification remain. |
 | [M3: educational pilot and open release](https://github.com/dcuccia/digital-handbell/milestone/4) | Later; depends on evidence from integrated hardware and appropriate safety review. |
 | [M4: future wireless exploration](https://github.com/dcuccia/digital-handbell/milestone/5) | Optional, not a first-instrument blocker. |
 

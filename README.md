@@ -17,19 +17,19 @@ phone or computer during play.
 ![Gold-coloured printed-bell CAD concept beside a cutaway showing its speaker, electronics and battery cartridge](docs/images/showcase/bell-and-cutaway.png)
 
 *Enclosure concept, not a product photograph. These preserved CAD views
-predate the latest six-layer PCB; fitting that board and its speaker
-connector into the assembly is still on the roadmap.*
+predate the latest six-layer PCB. The [December K2 fit prints](mechanical/studies/2026-12-02-k2-fit/README.md)
+use the six-layer board; the picture does not show that revision.*
 
 ## Where we are
 
-**November 2026: the six-layer PCB has reached zero unconnected items, and
-the first prototype PCBA batch has been ordered.** The next step is turning
-those boards into a reviewed, working instrument.
+**The first six-layer handbell has been assembled and played.** The next
+mechanical fit print addresses what the owner found during assembly: nut
+pockets, cable reach and the seal around the grille.
 
 | Ready to explore | Still to do |
 |---|---|
 | Native KiCad schematic, routed PCB and local libraries | Electrical/DFM review and disposition of remaining rule findings |
-| FreeCAD enclosure/cartridge studies and inert fit-print files | Updated assembly for the six-layer board, connector/harness clearance and physical fit |
+| [K2 four-part fit print](mechanical/studies/2026-12-02-k2-fit/README.md) with six-layer board poses | Try the revised joints, USB access, seam gasket and clip-only cell retention |
 | Prototype PCBA order placed with JLCPCB (quoted as 10 PCBs, 8 assembled) | Incoming inspection: confirm substitutions, via fill, placements and polarity on arrival, then staged bring-up |
 | Firmware: CircuitPython instrument, build/test/package scripts and bring-up steps, tested on a computer ([firmware](firmware/README.md)) | Run it on the prototype boards; measure latency, false rings, noise, levels and runtime |
 

@@ -2,19 +2,20 @@
 
 [Project home](../README.md) · [Gallery](../docs/design-gallery.md) · [Roadmap](../docs/roadmap.md)
 
-**Latest completed assembly: the September 24 four-layer IMU review.**
-The current electronics are newer: the zero-open six-layer PCB and relocated
-JST ACHL J1 **have not yet been rebound into this CAD**. New renders of an
-old model do not close that gap.
+**Current fit print: [December 2 K2 R1](studies/2026-12-02-k2-fit/README.md)**,
+for six-layer PCB `2f738ccb`: bronze shell, black handle, grille/carrier and
+yoke. It is a nominal assembly for bench testing, not a tested release. The
+September 24 assembly remains the source of the parts used for the first bell.
 
 ## Which files should I open?
 
 | Need | File or guide | Status |
 |---|---|---|
-| Editable complete printed bell | [printed-bell.FCStd](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/printed-bell.FCStd) | Latest completed assembly, bound to four-layer PCB `d2a098b0` |
-| Complete assembly in another CAD tool | [printed-bell-complete.step](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/printed-bell-complete.step) | Same completed review |
+| Current editable fit assembly | [k2-fit.FCStd](studies/2026-12-02-k2-fit/k2-fit.FCStd) | Six-layer poses; nominal screw/washer and J1 harness envelopes |
+| Current print files, STEP and assembly | [K2 fit print R1](studies/2026-12-02-k2-fit/README.md) | Matched four-part set; no printed cradle or cover |
+| First-build CAD and complete STEP | [printed-bell.FCStd](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/printed-bell.FCStd), [printed-bell-complete.step](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/printed-bell-complete.step) | Historical four-layer PCB `d2a098b0` |
 | Populated board alone | [full-populated-pcba.step](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/full-populated-pcba.step) | Historical four-layer component proxies with full contacts |
-| Structural prints / assembly instructions | [Build guide](../docs/build-a-handbell.md), [printed-bell study guide](studies/2026-09-13-printed-bell/README.md) and [completed outputs](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/) | Inert fit-study files, not a six-layer production kit |
+| First-build structural prints | [Printed-bell study guide](studies/2026-09-13-printed-bell/README.md) and [original outputs](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/) | Six historical pieces; not interchangeable with K2 R1 |
 | Pictures without CAD | [Design gallery](../docs/design-gallery.md) | Source-labelled enclosure, current PCB and earlier PCBA views |
 | Exact fit/evidence binding | [Fit report](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/fit-report.json), [artifact manifest](studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/artifact-manifest.json) | Nominal geometry and artifact checks, not physical qualification |
 
@@ -25,19 +26,19 @@ CAD and populated STEP retain them. It is not a battery-insulation gauge.
 
 ## Current integration gap
 
-Review package R4 must update exact board/part poses, the low-profile J1
-body and mated harness/wire exit, speaker and cell/contact clearances,
-mounts, USB support and reversible assembly/service access. The present
-direction is a housing relief at the east tab, not an unreviewed connector
-move. See the [J1 disposition](../hardware/handbell/quote-prep/2026-11-09-six-layer/unresolved-before-ordering.md#c-assembly-and-placement).
-No relief or six-layer assembly is implemented by this documentation refresh.
+K2 R1 now uses the six-layer board pose and reserves space for the mated J1
+and straight wire exit without moving the connector. R4 still needs the
+physical harness bend and service path, loaded cell/clip retention,
+USB seating with the real cable, printed-joint strength and seal performance.
+See the [J1 disposition](../hardware/handbell/quote-prep/2026-11-09-six-layer/unresolved-before-ordering.md#c-assembly-and-placement).
 
 **First physical build (owner report, late November 2026).** The owner has
 assembled a working handbell from the JLCPCB six-layer PCBA, using parts
 printed from `extended-run`. Bench observations of what fit, what needed
-rework and as-printed dimensions are not yet recorded in the repository.
-Record them as owner bench evidence before relying on the old nominal fit
-report for a new iteration.
+rework, the six-layer USB datum comparison and a **small K2 fastener test
+print** are in the [first-build follow-up](studies/2026-11-30-first-build/README.md).
+As-printed dimensions are not yet measured. The coupon is not a replacement
+shell or a completed six-layer CAD assembly.
 
 ## Starting a new mechanical iteration
 
