@@ -1,0 +1,241 @@
+{
+  "scope": "Inert K2 fit iteration; nominal body and harness envelopes, not loaded fit.",
+  "FreeCAD": [
+    "1",
+    "1",
+    "3"
+  ],
+  "inputs": {
+    "mechanical/studies/2026-12-02-k2-fit/build.py": "ffc9e0f5066334115816ffc261edd401e9b0b1b90675d6236d87436a358541e4",
+    "tools/build_printed_bell.py": "dcfae50c8a030af0c00d735107bc55b472a29d3b94d7cddb3d9eccbbfedcab14",
+    "tools/build_t8_cartridge.py": "22e806153f313685a9a96d12b90070bb1985259b50261011ac6ce0d298a4f04c",
+    "hardware/handbell/iterations/printed-bell-six-layer-review/handbell.kicad_pcb": "2f738ccbae390424b7248feb94bac5e0c677b81224d5d8f8b290bbb0cc6792e2",
+    "hardware/handbell/quote-prep/2026-11-09-six-layer/inventory.json": "9758bb11580cfae6b5310218c575022ae164444257b37c223d167ab73c1b5c4e",
+    "mechanical/studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/placement-snapshot.json": "443fe1b5f5dedd79799dd081b7fdc169caf494d1f01a38df7d1dd48d97d5d2ff",
+    "mechanical/studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/printed-bell.FCStd": "b2dff3477a5543f4f011277ab4e4d63765fbb84121a9c537709c63e3f43a610d"
+  },
+  "checks": {
+    "pockets": [
+      "Shell90",
+      "Shell210",
+      "Shell330",
+      "HandleM4",
+      "Carrier58",
+      "Carrier238",
+      "MH1Yoke",
+      "MH2Yoke"
+    ],
+    "fitted": 83,
+    "edge_segments": 163,
+    "rigid_withdrawal_samples_mm": [
+      0.5,
+      2,
+      4,
+      8,
+      12,
+      18,
+      24,
+      32,
+      45
+    ],
+    "seal_ID_CS_mm": [
+      58,
+      1.5
+    ],
+    "groove_ID_OD_depth_mm": [
+      58,
+      62.2,
+      1.2
+    ],
+    "usb_center_Z_mm": 23.45,
+    "shoulder_to_mouth_mm": 0.95,
+    "mh2_relief_refs": [
+      "C2",
+      "C3",
+      "Y1"
+    ],
+    "mh2_relief_mm": 0.22,
+    "checked_nominal_solid_interferences": {}
+  },
+  "roundtrips": {
+    "shell": {
+      "step": {
+        "sha256": "33649d8ec57019277c96256b72bbdcca3ac0072ad20e2e0bd57abfc1fabd8c27",
+        "units": "mm (STEP SI_UNIT)",
+        "roundtrip": {
+          "valid": true,
+          "solid_count": 1,
+          "volume_mm3": 23717.33869887345,
+          "bounds": {
+            "min_mm": [
+              -35.0,
+              -35.0,
+              -2.6759147232302636e-17
+            ],
+            "max_mm": [
+              35.0,
+              35.0,
+              55.8
+            ],
+            "size_mm": [
+              70.0,
+              70.0,
+              55.8
+            ]
+          }
+        },
+        "maximum_bound_error_mm": 2.6759147232302636e-17,
+        "volume_delta_mm3": 0.012672821616433794,
+        "maximum_per_solid_symmetric_difference_mm3": 0.0,
+        "brep_roundtrip_verified_not_only_bounds": true
+      },
+      "stl": {
+        "sha256": "81f30f239c9e88dde3b72677da1ee289e966227f78789a10e4916e9992bf0e33",
+        "units": "unitless; import mm at 100%",
+        "connected_components": 1,
+        "closed_manifold": true,
+        "self_intersections": false,
+        "reconstructed_brep_solid_count": 1,
+        "relative_volume_error": 0.00037567516747232443,
+        "status": "INERT ONLY"
+      }
+    },
+    "black-handle": {
+      "step": {
+        "sha256": "109731263dd5271da217c321f688a5d3fe9c5ac78e4c30ad6e7a5caf53b09d06",
+        "units": "mm (STEP SI_UNIT)",
+        "roundtrip": {
+          "valid": true,
+          "solid_count": 1,
+          "volume_mm3": 19775.321679442593,
+          "bounds": {
+            "min_mm": [
+              -11.4046875,
+              -11.4046875,
+              53.8
+            ],
+            "max_mm": [
+              11.4046875,
+              11.4046875,
+              135.8
+            ],
+            "size_mm": [
+              22.809375,
+              22.809375,
+              82.00000000000001
+            ]
+          }
+        },
+        "maximum_bound_error_mm": 0.0,
+        "volume_delta_mm3": 5.069116014055908e-06,
+        "maximum_per_solid_symmetric_difference_mm3": 0.0,
+        "brep_roundtrip_verified_not_only_bounds": true
+      },
+      "stl": {
+        "sha256": "70186226b98f0d3425cc33a8881a32f2fad6d9ea4bb32e2ca8b137ed1b8c2e6f",
+        "units": "unitless; import mm at 100%",
+        "connected_components": 1,
+        "closed_manifold": true,
+        "self_intersections": false,
+        "reconstructed_brep_solid_count": 1,
+        "relative_volume_error": 0.0008789855120790665,
+        "status": "INERT ONLY"
+      }
+    },
+    "flush-carrier": {
+      "step": {
+        "sha256": "0795d4acf5f8b0072cd0141480e2045166d428e3b8c22ce67cce08b200552ae1",
+        "units": "mm (STEP SI_UNIT)",
+        "roundtrip": {
+          "valid": true,
+          "solid_count": 1,
+          "volume_mm3": 8318.587409462198,
+          "bounds": {
+            "min_mm": [
+              -32.7,
+              -32.7,
+              -5.317737724841795e-16
+            ],
+            "max_mm": [
+              32.7,
+              32.7,
+              21.3
+            ],
+            "size_mm": [
+              65.4,
+              65.4,
+              21.3
+            ]
+          }
+        },
+        "maximum_bound_error_mm": 5.317737724841795e-16,
+        "volume_delta_mm3": 0.00012384452566038817,
+        "maximum_per_solid_symmetric_difference_mm3": 0.0,
+        "brep_roundtrip_verified_not_only_bounds": true
+      },
+      "stl": {
+        "sha256": "9564d8b9956c0fe9b08e5c24d33240de38a1ef2daa877f42e33adbdf45c3d45a",
+        "units": "unitless; import mm at 100%",
+        "connected_components": 1,
+        "closed_manifold": true,
+        "self_intersections": false,
+        "reconstructed_brep_solid_count": 1,
+        "relative_volume_error": 2.8923893193741717e-05,
+        "status": "INERT ONLY"
+      }
+    },
+    "yoke": {
+      "step": {
+        "sha256": "277ed6d5da6710f3e7a8a97c5f2191a96c73fd62e18889df7508984c918f554b",
+        "units": "mm (STEP SI_UNIT)",
+        "roundtrip": {
+          "valid": true,
+          "solid_count": 1,
+          "volume_mm3": 2094.585074581075,
+          "bounds": {
+            "min_mm": [
+              -17.5,
+              -24.085858741209098,
+              12.5
+            ],
+            "max_mm": [
+              17.5,
+              24.085858741207655,
+              25.0
+            ],
+            "size_mm": [
+              35.0,
+              48.17171748241675,
+              12.5
+            ]
+          }
+        },
+        "maximum_bound_error_mm": 2.9416469260468148e-12,
+        "volume_delta_mm3": -6.873912843730068e-05,
+        "maximum_per_solid_symmetric_difference_mm3": 0.0,
+        "brep_roundtrip_verified_not_only_bounds": true
+      },
+      "stl": {
+        "sha256": "3756499b3cc71c6a1f23cb8cc86444942e19497679fd47cb368e63cae16909e1",
+        "units": "unitless; import mm at 100%",
+        "connected_components": 1,
+        "closed_manifold": true,
+        "self_intersections": false,
+        "reconstructed_brep_solid_count": 1,
+        "relative_volume_error": 0.00040186244983292965,
+        "status": "INERT ONLY"
+      }
+    }
+  },
+  "exports": {
+    "black-handle.step": "109731263dd5271da217c321f688a5d3fe9c5ac78e4c30ad6e7a5caf53b09d06",
+    "flush-carrier.step": "0795d4acf5f8b0072cd0141480e2045166d428e3b8c22ce67cce08b200552ae1",
+    "INERT-black-handle.stl": "70186226b98f0d3425cc33a8881a32f2fad6d9ea4bb32e2ca8b137ed1b8c2e6f",
+    "INERT-flush-carrier.stl": "9564d8b9956c0fe9b08e5c24d33240de38a1ef2daa877f42e33adbdf45c3d45a",
+    "INERT-shell.stl": "81f30f239c9e88dde3b72677da1ee289e966227f78789a10e4916e9992bf0e33",
+    "INERT-yoke.stl": "3756499b3cc71c6a1f23cb8cc86444942e19497679fd47cb368e63cae16909e1",
+    "k2-fit.FCStd": "46869b144d491831353fe144f1fd9c0c5da159549bb2bd196633e2428b8a46b0",
+    "shell.step": "33649d8ec57019277c96256b72bbdcca3ac0072ad20e2e0bd57abfc1fabd8c27",
+    "yoke.step": "277ed6d5da6710f3e7a8a97c5f2191a96c73fd62e18889df7508984c918f554b"
+  }
+}

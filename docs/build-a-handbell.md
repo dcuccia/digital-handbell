@@ -4,12 +4,10 @@ The go-to page for turning an assembled PCBA into a working prototype
 handbell: what to buy, what to print, how to make the speaker lead and the
 order of assembly.
 
-> **Prototype status (November 2026).** The owner assembled the first
-> working handbell with a JLCPCB six-layer board. See the [physical fit
-> observations and M2 test coupon](../mechanical/studies/2026-11-30-first-build/README.md)
-> before printing another shell. The structural prints and hardware below come from the completed
-> **four-layer** fit model; they have not been re-checked against the
-> six-layer board or the new flush speaker connector. This is a design
+> **Prototype status (December 2026).** For the next six-layer bench build
+> use the [four K2 R1 prints, revised hardware and assembly order](../mechanical/studies/2026-12-02-k2-fit/README.md).
+> The original six-piece set below was used for the first working handbell.
+> Do not mix the two sets. K2 R1 has not yet been printed. This is a design
 > review build for adults at the bench, **not a child-use kit**. Read the
 > [safety gates](#battery-and-safety-gates) before inserting a cell.
 
@@ -31,10 +29,10 @@ package models and simplified J1/clip proxies, not assembly or fit proof.
 | Group | Per bell | Notes |
 |---|---|---|
 | PCBA | 1 assembled six-layer board | Includes both battery clips (BT1/BT2, C6993377) and the board-side speaker header J1 (JST BM02B-ACHLKS-GAN-ETF, C594367) |
-| Printed parts | 6 pieces | Shell, handle, carrier/grille, yoke, cell cradle, cell cover ([section 3](#3-print-the-parts)) |
+| Printed parts | 4 for K2 R1; 6 for first build | [Section 3](#3-print-the-parts) |
 | Speaker | 1 Gikfun EK1794, 4 ohm, 40 mm | Measured D40/H19 unit |
 | Speaker lead | 1 two-wire harness | JST ACHL 1.2 mm pitch ([section 4](#4-make-the-speaker-lead)) |
-| Fasteners | 6 M2x6, 3 M2x8, 9 M2 nuts, 1 M4x16 pan head + M4 nut + DIN 9021 washer | [section 2](#2-procurement-for-eight-bells) |
+| Fasteners | K2 R1: 4 M2x6, 3 M2x8, 7 M2 nuts, 2 M2 insulating washers, 1 M4x16 pan head + M4 nut + DIN 9021 washer | Add a 58 mm ID x 1.5 mm section O-ring. [Section 2](#2-procurement-for-eight-bells) quantities are for the first build. |
 | Cell | 1 Vapcell T8 16340 button-top | **Only after** the safety gates |
 
 ## 2. Procurement for eight bells
@@ -59,7 +57,10 @@ the retained printed-bell assembly, **not an updated six-layer fit approval**.
 
 ## 3. Print the parts
 
-**Files.** Use the completed model in
+**Current K2 R1:** [print files, colour, orientation and slicer notes](../mechanical/studies/2026-12-02-k2-fit/README.md).
+Print one bronze shell and one each black handle, carrier/grille and yoke.
+
+**First build only.** The preserved six-piece set is in
 [`mechanical/studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/`](../mechanical/studies/2026-09-13-printed-bell/imu-four-layer-review/extended-run/):
 
 | Print | STL | Suggested filament |
@@ -205,7 +206,8 @@ remain open.
 
 ## 5. Assemble
 
-Follow this order. It matches the completed fit model; reverse it to service.
+**K2 R1:** use the [washer-clamp, gasket and fixed-port instructions](../mechanical/studies/2026-12-02-k2-fit/README.md#what-changed-and-how-to-try-it);
+there is no separate cradle or cover. **First build only:** follow the order below and reverse it to service.
 Keep loose nuts in a tray.
 
 1. With the shell empty, side-load the handle nut, fit the keyed handle and

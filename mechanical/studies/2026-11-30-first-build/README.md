@@ -1,6 +1,10 @@
 # First-build follow-up: try one M2 joint before reprinting the bell
 
-**Print only the [front-lug coupon (STL)](INERT-front-lug-coupon.stl).**
+**December 2 result:** the owner printed both stations; both worked, and A
+handled more torque by feel. The [four-part K2 fit revision](../2026-12-02-k2-fit/README.md)
+uses A. The original coupon and pre-test evidence follow unchanged.
+
+**Original test: print only the [front-lug coupon (STL)](INERT-front-lug-coupon.stl).**
 It is a freestanding test of two nut pockets with the existing M2 hardware,
 not a replacement part. The first bell combined [September 24 four-layer
 CAD (`d2a098b0`)](../2026-09-13-printed-bell/imu-four-layer-review/extended-run/)

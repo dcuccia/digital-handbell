@@ -1,0 +1,5 @@
+# completion.json binds the generator and exported CAD bytes.
+build.py -text
+*.step -text
+*.stl binary
+*.FCStd binary
